@@ -35,12 +35,7 @@ Supports **IMAP/SMTP** (Gmail, Outlook, QQ, 163, 126, etc.) and **Microsoft Exch
 
 ```bash
 # Install from PyPI
-pip install email-cli
-
-# Or install from source
-git clone https://github.com/hanzhichao/email-cli.git
-cd email-cli
-pip install -e .
+pip install python-email-cli
 ```
 
 ---
